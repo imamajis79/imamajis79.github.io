@@ -37,14 +37,21 @@ jobs:
       - name: Build static export
         run: npm run build
 
+      - name: Verify index.html
+        run: |
+          echo "Lokasi kerja:"
+          pwd
+          echo "Isi folder out:"
+          ls -la out
+          test -f out/index.html
+
       - name: Add .nojekyll
         run: touch out/.nojekyll
-
+        
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./out
-
+          path: ./out 
   deploy:
     environment:
       name: github-pages
