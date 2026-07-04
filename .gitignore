@@ -1,0 +1,43 @@
+﻿# dependencies
+node_modules/
+
+# build outputs
+.next/
+out/
+dist/
+
+# environment files
+.env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# local and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# coverage and caches
+coverage/
+*.tsbuildinfo
+
+# archives and database dumps
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.sql
+
+# temporary files
+*.tmp
+*.bak
